@@ -51,8 +51,14 @@ The default is to **simulate every route, then really build the top 2** (`--exec
 
 ## Install
 
+> **Catalog updates on hold.** From 31 January 2027 the Hermes plugin catalog accepts updates only from plugins built on
+> Hermes' new Python plugin SDK. Branchpoint cannot move to it yet: the SDK does not let a plugin choose
+> which model each call uses, which Branchpoint's per-run models depend on ([requested in hermes-agent#180744](https://github.com/NousResearch/hermes-agent/issues/180744)).
+> Until Hermes adds this, the catalog listing stays at its current version.
+> The listed version is not affected.
+
 ```bash
-hermes plugins install branchpoint --enable                        # once listed in the catalog
+hermes plugins install branchpoint --enable                        # from the Hermes plugin catalog
 hermes plugins install Sahil-SS9/hermes-branchpoint --enable       # straight from GitHub
 ```
 
